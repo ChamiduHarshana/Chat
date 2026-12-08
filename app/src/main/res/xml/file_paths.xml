@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path
+        name="downloads"
+        path="Download/" />
+    <files-path
+        name="received_files"
+        path="received/" />
+    <files-path
+        name="profile_images"
+        path="profile/" />
+    <cache-path
+        name="camera_and_voice_cache"
+        path="." />
+</paths>

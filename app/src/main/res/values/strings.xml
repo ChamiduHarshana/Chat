@@ -1,0 +1,188 @@
+<resources>
+    <string name="app_name">BlueChat</string>
+    <string name="onboarding_title">Set Up Your BlueChat Profile</string>
+    <string name="onboarding_subtitle">Create your local profile to chat over Bluetooth and share files or voice notes via Wi-Fi Direct with zero internet.</string>
+    <string name="display_name_label">Full Name / Display Name</string>
+    <string name="display_name_hint">e.g. Alex Rivera</string>
+    <string name="display_name_error">Please enter a name (2–24 characters).</string>
+    <string name="age_label">Age</string>
+    <string name="age_hint">e.g. 24</string>
+    <string name="age_error">Enter a valid age (13–120).</string>
+    <string name="phone_label">Phone Number</string>
+    <string name="phone_hint">e.g. +1 555 234 5678</string>
+    <string name="phone_error">Enter a valid phone number (7–18 digits).</string>
+    <string name="hide_phone_title">Hide Phone Number</string>
+    <string name="hide_phone_subtitle">Keep your phone number private from nearby peers and chats.</string>
+    <string name="pick_photo_gallery">Gallery</string>
+    <string name="pick_photo_camera">Camera</string>
+    <string name="change_photo_label">Add Profile Photo (DP)</string>
+
+    <string name="permissions_card_title">Bluetooth &amp; Wi-Fi Direct Access</string>
+    <string name="permissions_card_body_modern">BlueChat needs Nearby Devices (Bluetooth &amp; Wi-Fi Direct) to discover peers, maintain chat links, and stream files directly.</string>
+    <string name="permissions_card_body_legacy">On this Android version, Bluetooth &amp; Wi-Fi Direct discovery require Location permission so the system can find nearby devices. No location is stored.</string>
+    <string name="grant_permissions_button">Grant Permissions</string>
+    <string name="permissions_granted_label">All Nearby Permissions Granted</string>
+    <string name="get_started_button">Save Profile &amp; Enter</string>
+
+    <string name="edit_profile_title">Edit Profile &amp; Privacy</string>
+    <string name="save_profile_button">Save Profile</string>
+    <string name="profile_saved_message">Profile updated locally</string>
+
+    <string name="home_tab_chats">Chats</string>
+    <string name="home_tab_groups">Groups</string>
+    <string name="home_visible_label">Visible to Nearby Devices</string>
+    <string name="home_hidden_label">Hidden Mode</string>
+    <string name="scan_button_start">Scan</string>
+    <string name="scan_button_stop">Stop</string>
+    <string name="scanning_active">Scanning for BlueChat peers…</string>
+    <string name="bluetooth_off_title">Bluetooth is turned off</string>
+    <string name="bluetooth_off_subtitle">Enable Bluetooth to discover nearby users and receive messages.</string>
+    <string name="enable_bluetooth_button">Turn On</string>
+    <string name="permission_missing_title">Nearby permissions required</string>
+    <string name="permission_missing_subtitle">Grant Bluetooth and Wi-Fi Direct permissions so BlueChat can scan and connect.</string>
+    <string name="section_nearby_users">Nearby BlueChat Users</string>
+    <string name="section_recent_chats">Recent Conversations</string>
+    <string name="view_mode_radar">Radar</string>
+    <string name="view_mode_list">List</string>
+    <string name="empty_nearby_title">No nearby peers detected yet</string>
+    <string name="empty_nearby_subtitle">Tap Scan and make sure the other phone has BlueChat open and visible.</string>
+    <string name="empty_recent_title">No saved conversations</string>
+    <string name="empty_recent_subtitle">Connect to any nearby BlueChat user above to start an offline chat.</string>
+    <string name="connect_button">Connect</string>
+    <string name="open_chat_button">Chat</string>
+    <string name="connecting_button">Linking…</string>
+
+    <string name="groups_section_title">Offline Group Chats</string>
+    <string name="create_group_button">New Group</string>
+    <string name="create_group_dialog_title">Create Offline Group</string>
+    <string name="group_name_label">Group Name</string>
+    <string name="group_name_hint">e.g. Trail Team, Study Pod</string>
+    <string name="select_members_label">Select Peers (%1$d selected)</string>
+    <string name="no_peers_for_group">Scan or chat with peers first so you can add them to a group.</string>
+    <string name="empty_groups_title">No offline groups yet</string>
+    <string name="empty_groups_subtitle">Create a group chat with multiple nearby or saved peers to message everyone at once.</string>
+    <string name="group_members_count">%1$d members</string>
+
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_reconnecting">Reconnecting (%1$d/%2$d)…</string>
+    <string name="status_offline">Offline</string>
+    <string name="reconnect_button">Reconnect</string>
+    <string name="message_input_hint">Write an offline message…</string>
+    <string name="message_disconnected_hint">Peer offline — reconnect or queue message</string>
+    <string name="send_cd">Send message</string>
+    <string name="attach_cd">Attach file or media</string>
+    <string name="record_voice_cd">Record voice message</string>
+    <string name="stop_voice_cd">Send voice message</string>
+    <string name="cancel_voice_cd">Cancel voice recording</string>
+    <string name="recording_label">Recording voice note…</string>
+    <string name="queue_message_button">Queue</string>
+    <string name="empty_chat_title">Secure Local Channel Ready</string>
+    <string name="empty_chat_subtitle">Messages send over Bluetooth; voice notes, photos, and files stream at high speed over Wi-Fi Direct.</string>
+
+    <string name="attachment_sheet_title">Share via Wi-Fi Direct</string>
+    <string name="attach_photo_video_title">Photos &amp; Videos</string>
+    <string name="attach_photo_video_subtitle">Pick images or videos via Android Photo Picker</string>
+    <string name="attach_document_zip_title">Documents &amp; Archives</string>
+    <string name="attach_document_zip_subtitle">Send PDFs, office docs, APKs, or ZIP archives</string>
+    <string name="wifi_direct_ready_label">Wi-Fi Direct High-Speed Channel</string>
+    <string name="cancel_transfer_cd">Cancel file transfer</string>
+    <string name="open_file_button">Open</string>
+
+    <string name="settings_title">Settings &amp; Diagnostics</string>
+    <string name="settings_profile_section">Profile &amp; Privacy</string>
+    <string name="edit_profile_button">Edit Profile</string>
+    <string name="phone_hidden_badge">Phone Hidden</string>
+    <string name="phone_visible_badge">Phone Visible</string>
+    <string name="settings_connection_section">Connection Behavior</string>
+    <string name="auto_reconnect_title">Auto-Reconnect on Drop</string>
+    <string name="auto_reconnect_subtitle">Automatically attempt up to 3 reconnection retries if the link drops unexpectedly.</string>
+    <string name="settings_storage_section">Local Storage</string>
+    <string name="clear_history_button">Clear All Chat History</string>
+    <string name="clear_history_confirm_title">Clear Offline History?</string>
+    <string name="clear_history_confirm_body">This permanently deletes all saved 1-on-1 messages, group chats, and peer records from this device.</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="confirm_clear_button">Delete All</string>
+    <string name="settings_logs_section">Bluetooth &amp; Transfer Logs</string>
+    <string name="clear_logs_button">Clear Logs</string>
+
+    <string name="notif_channel_name">BlueChat Active Connection</string>
+    <string name="notif_channel_desc">Keeps peer-to-peer Bluetooth and Wi-Fi Direct sessions alive.</string>
+    <string name="notif_title_active">BlueChat Running</string>
+    <string name="notif_action_stop">Disconnect</string>
+
+    <string name="airdrop_share_title">Drop via BlueChat</string>
+    <string name="airdrop_share_subtitle">Tap any nearby BlueChat user on the radar to send immediately over Wi-Fi Direct.</string>
+    <string name="airdrop_quick_drop_button">Quick Drop</string>
+    <string name="airdrop_done_button">Done</string>
+    <string name="airdrop_waiting_acceptance">Waiting for peer to accept…</string>
+    <string name="airdrop_sending_status">Dropping %1$d%%…</string>
+    <string name="airdrop_completed_status">Dropped successfully!</string>
+    <string name="airdrop_declined_status">Drop declined by peer</string>
+
+    <string name="incoming_drop_badge">INCOMING DROP</string>
+    <string name="incoming_drop_title">Incoming BlueChat Drop</string>
+    <string name="incoming_drop_single_hint">wants to share a file</string>
+    <string name="incoming_drop_multi_hint">wants to share %1$d items</string>
+    <string name="incoming_drop_phone_hidden">Phone number hidden</string>
+    <string name="incoming_drop_decline">Decline</string>
+    <string name="incoming_drop_accept">Accept</string>
+    <string name="incoming_drop_items_summary">%1$d item(s) • %2$s</string>
+
+    <string name="ghost_mode_title">Ghost / Invisible Mode</string>
+    <string name="ghost_mode_subtitle">Hide from nearby radars while still scanning and receiving drops.</string>
+    <string name="ghost_mode_active_pill">Ghost Mode</string>
+
+    <string name="qr_connect_title">QR Connect</string>
+    <string name="qr_tab_my_code">My QR</string>
+    <string name="qr_tab_scan_peer">Scan Peer</string>
+    <string name="qr_share_hint">Let a nearby BlueChat peer scan this code to link directly and verify identity.</string>
+    <string name="qr_scan_hint">Point camera at a BlueChat peer QR code</string>
+    <string name="qr_camera_permission_title">Camera Access Needed</string>
+    <string name="qr_camera_permission_body">Allow camera access to scan another device&apos;s BlueChat QR code.</string>
+    <string name="grant_camera_button">Grant Camera</string>
+
+    <string name="transfer_history_title">Transfer History</string>
+    <string name="transfer_history_clear">Clear</string>
+    <string name="transfer_history_empty">No file transfers yet</string>
+    <string name="transfer_history_empty_sub">Sent and received Wi-Fi Direct files will appear here with transfer speed.</string>
+
+    <string name="mesh_sos_title">Mesh Relay &amp; SOS</string>
+    <string name="sos_card_title">Emergency Offline SOS</string>
+    <string name="sos_card_subtitle">Broadcast a high-priority SOS beacon across connected BlueChat mesh hops.</string>
+    <string name="sos_note_hint">Optional status note (e.g. Location / Need aid)</string>
+    <string name="sos_send_button">Broadcast SOS</string>
+    <string name="mesh_broadcast_title">Multi-Hop Mesh Broadcast</string>
+    <string name="mesh_broadcast_hint">Write a message to relay across nearby peers…</string>
+    <string name="mesh_send_button">Relay</string>
+    <string name="sos_alerts_section">Recent SOS Alerts</string>
+    <string name="mesh_logs_section">Mesh Hop Log</string>
+    <string name="acknowledge_button">Acknowledge</string>
+
+    <string name="walkie_title">Walkie-Talkie PTT</string>
+    <string name="walkie_ptt_hold">HOLD TO TALK</string>
+    <string name="walkie_ptt_transmitting">TRANSMITTING</string>
+    <string name="walkie_hands_free">Hands-Free Lock</string>
+    <string name="walkie_speaker">Speaker</string>
+    <string name="walkie_mute">Mic Mute</string>
+    <string name="walkie_roger_beep">Roger Beep</string>
+    <string name="walkie_mic_permission_body">Microphone permission is needed for live offline Walkie-Talkie voice.</string>
+    <string name="grant_mic_button">Enable Mic</string>
+
+    <string name="call_incoming_title">Incoming Call</string>
+    <string name="call_accept">Accept</string>
+    <string name="call_decline">Decline</string>
+    <string name="call_end">End</string>
+    <string name="call_mute_mic">Mute</string>
+    <string name="call_toggle_video">Video</string>
+    <string name="call_flip_camera">Flip</string>
+    <string name="call_speaker">Speaker</string>
+
+    <string name="pinned_banner_label">Pinned</string>
+    <string name="unpin_button">Unpin</string>
+    <string name="draft_badge">Draft</string>
+    <string name="quick_action_qr">QR Link</string>
+    <string name="quick_action_walkie">Walkie</string>
+    <string name="quick_action_history">History</string>
+    <string name="quick_action_sos">SOS Mesh</string>
+</resources>

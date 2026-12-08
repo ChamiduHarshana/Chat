@@ -1,0 +1,6 @@
+{
+  "name": "BlueChat",
+  "description": "Offline peer-to-peer Bluetooth Low Energy and Classic RFCOMM chat app for discovering nearby users and messaging without internet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
